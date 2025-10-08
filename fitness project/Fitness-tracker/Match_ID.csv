@@ -1,0 +1,11 @@
+Match_ID,Date,Team_Home,Team_Away,Possession_Home,Possession_Away,Shots_Home,Shots_Away,Goals_Home,Goals_Away,Pass_Accuracy_Home,Pass_Accuracy_Away
+1,2025-01-01,Barcelona,Real Madrid,48,52,11,11,1,5,78,92
+2,2025-01-05,Paris Saint-Germain,Manchester United,44,56,16,15,0,0,78,79
+3,2025-01-10,Liverpool,Paris Saint-Germain,53,47,14,15,5,0,95,95
+4,2025-01-15,Chelsea,Real Madrid,57,43,12,18,0,1,83,78
+5,2025-01-20,Juventus,Inter Milan,48,52,8,9,4,3,86,85
+6,2025-01-25,Chelsea,Liverpool,57,43,15,10,5,3,89,83
+7,2025-01-30,Manchester City,Barcelona,58,42,11,15,5,2,86,80
+8,2025-02-04,Chelsea,Paris Saint-Germain,51,49,19,15,2,2,83,82
+9,2025-02-09,Barcelona,Real Madrid,45,55,20,12,4,5,93,84
+10,2025-02-14,Juventus,Liverpool,46,54,17,16,5,1,77,83
